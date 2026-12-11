@@ -18,6 +18,8 @@ enableTuningMetadata=FALSE
 offlineLogNumber=20
 
 raiserecoverysigabrt=FALSE
+raisesigabrt=FALSE
+algoEISSupportedValue=0:16|1:0|21:16|G:0
 pdafHWEnable=TRUE
 disablePDAF=FALSE
 isPhyicalMultiCameraSupported=TRUE

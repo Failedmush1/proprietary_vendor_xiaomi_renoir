@@ -30,8 +30,8 @@
 #
 
 service vendor.sensors /vendor/bin/sscrpcd sensorspd
-    class early_hal
     user system
     group system wakelock
     capabilities BLOCK_SUSPEND
     shutdown critical
+    disabled
